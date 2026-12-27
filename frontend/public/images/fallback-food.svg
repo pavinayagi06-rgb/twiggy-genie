@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE8D6" />
+      <stop offset="100%" stop-color="#FFCDB2" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)" />
+  <circle cx="200" cy="145" r="68" fill="#FFFFFF" opacity="0.85" />
+  <circle cx="200" cy="145" r="52" fill="#FFF4EB" stroke="#FF6B35" stroke-width="4" />
+  <text x="200" y="160" text-anchor="middle" font-size="48">🍛</text>
+  <text x="200" y="248" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="600" fill="#8C2A10">Fresh Food Ready</text>
+</svg>

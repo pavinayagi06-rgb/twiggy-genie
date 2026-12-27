@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="240" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2E8"/>
+      <stop offset="100%" stop-color="#FFE6D5"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="78" y1="62" x2="162" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF8352"/>
+      <stop offset="100%" stop-color="#E85A26"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="120" cy="148" rx="68" ry="11" fill="#F2CFC0" opacity="0.55"/>
+  <circle cx="120" cy="88" r="62" fill="url(#bg)"/>
+  <circle cx="62" cy="54" r="5" fill="#FDBA74" opacity="0.7"/>
+  <circle cx="182" cy="60" r="6" fill="#6EE7B7" opacity="0.7"/>
+  <circle cx="172" cy="122" r="4" fill="#F97316" opacity="0.5"/>
+  <!-- Handle -->
+  <path d="M98 70C98 52 142 52 142 70" stroke="#C2410C" stroke-width="6" stroke-linecap="round"/>
+  <!-- Bag Body -->
+  <path d="M74 68H166L158 140C157.4 145.6 152.6 150 147 150H93C87.4 150 82.6 145.6 82 140L74 68Z" fill="url(#bag)"/>
+  <path d="M74 68H166L164 82H76L74 68Z" fill="#FF9A70" opacity="0.45"/>
+  <!-- Subtle Cloche Icon inside Bag -->
+  <path d="M98 122C98 109.8 107.8 100 120 100C132.2 100 142 109.8 142 122H98Z" fill="#FFFFFF" opacity="0.95"/>
+  <circle cx="120" cy="95" r="4" fill="#FFFFFF"/>
+  <rect x="93" y="124" width="54" height="5" rx="2.5" fill="#FFFFFF" opacity="0.95"/>
+  <!-- Steam wisps -->
+  <path d="M111 87C109.5 83 112.5 80 111 76" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+  <path d="M129 87C127.5 83 130.5 80 129 76" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+</svg>

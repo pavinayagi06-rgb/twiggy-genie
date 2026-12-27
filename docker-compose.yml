@@ -1,0 +1,31 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: twiggy-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - twiggy_mongo_data:/data/db
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    environment:
+      MONGODB_URI: mongodb://mongo:27017
+      MONGODB_DB: twiggy_genie
+      DATASET_DIR: /data/upload
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      HIGH_VALUE_THRESHOLD: ${HIGH_VALUE_THRESHOLD:-2000}
+      CONFIRMATION_TTL_SECONDS: ${CONFIRMATION_TTL_SECONDS:-600}
+    volumes:
+      - ../upload:/data/upload:ro
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mongo
+
+volumes:
+  twiggy_mongo_data:

@@ -1,0 +1,35 @@
+# Environment & secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Firebase / Cloud project bindings & client config
+firebase-applet-config.json
+.firebaserc
+*-service-account*.json
+*credentials*.json
+
+# Python virtualenvs, caches & Cloud Run vendored packages
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+vendor/
+_vendor/
+
+# Node / Vite frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+build/
+.cache/
+*.tsbuildinfo
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
